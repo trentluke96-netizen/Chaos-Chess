@@ -1,0 +1,45 @@
+
+# Chaos Chess — Core Rules
+
+## 1. Objective
+Win using standard chess checkmate rules.
+
+## 2. Turn sequence
+1. Start the active player's turn.
+2. Generate three distinct, eligible Chaos Cards.
+3. Display their abilities, advantages and trade-offs.
+4. The active player chooses exactly one card.
+5. Activate that card's temporary rule.
+6. The player makes one legal chess move.
+7. Resolve captures, checks and promotions.
+8. Expire the card effect.
+9. Switch players and repeat.
+
+## 3. Card restrictions
+- Cards affect only the active player.
+- Cards last for one move only.
+- A card must be chosen before moving.
+- Only one card may be activated per turn.
+- Card effects cannot override king safety.
+- No permanent card effects in the first version.
+
+## 4. Standard chess rules
+The game must support:
+- All six chess piece types.
+- Legal movement and captures.
+- Check and checkmate.
+- Stalemate.
+- Castling.
+- En passant.
+- Pawn promotion.
+- Draw conditions.
+
+## 5. Initial game mode
+Local two-player on one device.
+
+## 6. Future features
+- Twelve initial Chaos Cards.
+- Card selection animations.
+- Computer opponent.
+- Sound and visual effects.
+- Online multiplayer (later).
