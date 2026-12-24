@@ -1,0 +1,19 @@
+{
+  "background_color": "#f6f1e7",
+  "description": "Chaos Chess \u2014 3D chess with 40 Rule Cards. Play vs the computer or with a friend, on one device.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "name": "Chaos Chess",
+  "orientation": "any",
+  "scope": "./",
+  "short_name": "Chaos Chess",
+  "start_url": "./index.html",
+  "theme_color": "#2f5d3a"
+}
